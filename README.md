@@ -30,5 +30,5 @@ medicines_Prescription_Generic.txt, medicines_Prescription_Branded.txt,
 users.txt and sales.txt.
 
 ## Author
-Josh Van Lee B. Padilla, BSCPE-2, CPE261-H2
+Padilla, Josh Van Lee B. | BSCPE-2 | CPE261-H2
 Instructor: Engr. Julian N. Semblante
