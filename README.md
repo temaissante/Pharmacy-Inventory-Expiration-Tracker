@@ -31,4 +31,5 @@ users.txt and sales.txt.
 
 ## Author
 Padilla, Josh Van Lee B. | BSCPE-2 | CPE261-H2
+
 Instructor: Engr. Julian N. Semblante
